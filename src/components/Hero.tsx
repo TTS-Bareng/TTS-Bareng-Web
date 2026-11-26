@@ -3,6 +3,7 @@ import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { ArrowRight, Flame, Star } from 'lucide-react';
 import { useToast } from './Toast';
 import { AppleLogo, GooglePlayLogo } from './StoreIcons';
+import { APPLE_APP_STORE_URL } from '../lib/constants';
 
 export const Hero: React.FC = () => {
   const { showToast } = useToast();
@@ -26,14 +27,6 @@ export const Hero: React.FC = () => {
   const handleMouseLeave = () => {
     rawX.set(0);
     rawY.set(0);
-  };
-
-  const handleAppleClick = () => {
-    showToast(
-      'App Store (iOS)',
-      'Aplikasi sedang disiapkan untuk Apple App Store & TestFlight. Pre-registrasi sekarang untuk dapat info saat rilis!',
-      'apple'
-    );
   };
 
   const handleGoogleClick = () => {
@@ -102,8 +95,10 @@ export const Hero: React.FC = () => {
             className="flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto mb-12"
           >
             {/* Apple App Store */}
-            <button
-              onClick={handleAppleClick}
+            <a
+              href={APPLE_APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex-1 sm:flex-initial flex items-center justify-center gap-3 px-6 py-3.5 rounded-2xl bg-slate-950 hover:bg-slate-900 text-white transition-all duration-200 active:scale-95 shadow-sm group cursor-pointer"
             >
               <AppleLogo className="w-5 h-5 text-white shrink-0 group-hover:scale-105 transition-transform" />
@@ -111,7 +106,7 @@ export const Hero: React.FC = () => {
                 <span className="text-[10px] text-slate-400 font-medium">Download di</span>
                 <span className="text-sm font-bold tracking-tight">App Store</span>
               </div>
-            </button>
+            </a>
 
             {/* Google Play */}
             <button

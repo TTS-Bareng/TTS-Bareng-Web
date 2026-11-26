@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Sparkles, Menu, X, ArrowUpRight } from 'lucide-react';
-import { useToast } from './Toast';
+import { APPLE_APP_STORE_URL } from '../lib/constants';
 
 const NAV_LINKS = [
   { label: 'Fitur', href: '#fitur' },
@@ -10,7 +10,6 @@ const NAV_LINKS = [
 ];
 
 export const Navbar: React.FC = () => {
-  const { showToast } = useToast();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -21,13 +20,6 @@ export const Navbar: React.FC = () => {
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-
-  const handleDownloadClick = () => {
-    showToast(
-      'Aplikasi Segera Hadir',
-      'Versi iOS & Android sedang dalam tahap finalisasi. Pre-registrasi sekarang untuk akses lebih awal!'
-    );
-  };
 
   return (
     <header className="fixed top-0 left-0 right-0 z-40 px-4 sm:px-6 pt-3 sm:pt-4 pointer-events-none">
@@ -74,13 +66,15 @@ export const Navbar: React.FC = () => {
 
           {/* Right CTA */}
           <div className="flex items-center gap-2">
-            <button
-              onClick={handleDownloadClick}
+            <a
+              href={APPLE_APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="relative overflow-hidden px-4 sm:px-5 py-2 rounded-full bg-surface-950 hover:bg-brand-600 text-white text-xs font-semibold tracking-wide transition-all duration-300 shadow-sm flex items-center gap-1.5 active:scale-95 group cursor-pointer"
             >
               <span>Dapatkan App</span>
               <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform stroke-[2.5]" />
-            </button>
+            </a>
 
             {/* Mobile hamburger */}
             <button
@@ -116,16 +110,16 @@ export const Navbar: React.FC = () => {
                 </a>
               ))}
               <div className="pt-2 border-t border-black/[0.06] mt-1">
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    handleDownloadClick();
-                  }}
+                <a
+                  href={APPLE_APP_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileMenuOpen(false)}
                   className="w-full py-2.5 rounded-xl bg-surface-950 text-white text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                  <span>Dapatkan Akses Pre-registrasi</span>
-                </button>
+                  <span>Unduh di App Store</span>
+                </a>
               </div>
             </div>
           </motion.div>

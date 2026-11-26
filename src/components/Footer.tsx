@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
 import { useToast } from './Toast';
+import { APPLE_APP_STORE_URL } from '../lib/constants';
 
 interface FooterProps {
   onOpenLegal?: (tab: 'privacy' | 'terms' | 'kbbi') => void;
@@ -147,8 +148,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                 Akses &amp; Bantuan
               </span>
               <div className="flex flex-col gap-2.5 text-xs sm:text-[13px] text-slate-400 font-medium">
-                <a href="#cta" className="hover:text-white transition-colors">
-                  Pre-registrasi VIP
+                <a
+                  href={APPLE_APP_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Unduh di App Store
                 </a>
                 <button
                   onClick={handlePrivacyClick}

@@ -31,7 +31,7 @@ const FAQS: FAQItem[] = [
   {
     question: 'Kapan TTS Bareng resmi tersedia di Google Play & App Store?',
     answer:
-      'Saat ini aplikasi sedang dalam tahap pre-registrasi dan pengujian TestFlight iOS serta internal testing Google Play Console. Daftarkan email Anda pada form di bawah untuk mendapatkan akses awal eksklusif saat peluncuran resmi!',
+      'TTS Bareng sudah resmi tersedia di Apple App Store untuk pengguna iOS. Untuk versi Android (Google Play), rilis masih dalam tahap persiapan dan Anda dapat mendaftarkan email di bawah untuk mendapatkan notifikasi peluncuran.',
   },
 ];
 

@@ -187,7 +187,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                       5. Kontak Pengembang &amp; Bantuan Privasi
                     </h4>
                     <p className="text-slate-400 text-xs leading-relaxed">
-                      Jika Anda memiliki pertanyaan terkait privasi data atau ingin mengajukan permohonan informasi, hubungi tim pengembang kami melalui email: <a href="mailto:mabar.tekatekisilang@gmail.com" className="text-sky-400 underline hover:text-sky-300">mabar.tekatekisilang@gmail.com</a>.
+                      Jika Anda memiliki pertanyaan terkait privasi data atau ingin mengajukan permohonan informasi, hubungi tim pengembang kami melalui email: <a href="mailto:mabar.tekatekisilang@gmail.com" className="text-sky-400 underline hover:text-sky-300">mabar.tekatekisilang@gmail.com</a> atau kunjungi situs resmi di <a href="https://tts-bareng-web.akashaaa-id.workers.dev" target="_blank" rel="noreferrer" className="text-sky-400 underline hover:text-sky-300">https://tts-bareng-web.akashaaa-id.workers.dev</a>.
                     </p>
                   </div>
                 </div>
@@ -258,16 +258,25 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                         className="text-sky-400 underline font-bold"
                       >
                         Apple Standard EULA
+                      </a>{' '}
+                      dan mengelola atau membatalkan langganan melalui{' '}
+                      <a
+                        href="https://apps.apple.com/account/subscriptions"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-sky-400 underline font-bold"
+                      >
+                        Pengaturan Langganan Apple
                       </a>.
                     </p>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-slate-950/60 border border-slate-800">
                     <h4 className="font-bold text-white mb-1">
-                      6. Pembatasan Tanggung Jawab
+                      6. Pembatasan Tanggung Jawab &amp; Kontak
                     </h4>
                     <p className="text-slate-400 text-xs leading-relaxed">
-                      Layanan game disediakan sebagaimana adanya (*as is*). Pengembang terus memperbarui dan menjaga stabilitas aplikasi, namun tidak bertanggung jawab atas kerugian perangkat keras akibat penggunaan di luar spesifikasi wajar.
+                      Layanan game disediakan sebagaimana adanya (*as is*). Pengembang terus memperbarui dan menjaga stabilitas aplikasi, namun tidak bertanggung jawab atas kerugian perangkat keras akibat penggunaan di luar spesifikasi wajar. Untuk dukungan atau pertanyaan ketentuan, hubungi <a href="mailto:mabar.tekatekisilang@gmail.com" className="text-sky-400 underline hover:text-sky-300">mabar.tekatekisilang@gmail.com</a> atau kunjungi <a href="https://tts-bareng-web.akashaaa-id.workers.dev" target="_blank" rel="noreferrer" className="text-sky-400 underline hover:text-sky-300">https://tts-bareng-web.akashaaa-id.workers.dev</a>.
                     </p>
                   </div>
                 </div>

@@ -4,6 +4,7 @@ import { Check, ArrowRight, Sparkles, Users, Star } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { useToast } from './Toast';
 import { AppleLogo, GooglePlayLogo } from './StoreIcons';
+import { APPLE_APP_STORE_URL } from '../lib/constants';
 
 export const CTASection: React.FC = () => {
   const { showToast } = useToast();
@@ -30,14 +31,6 @@ export const CTASection: React.FC = () => {
     } catch {
       // safe fallback
     }
-  };
-
-  const handleAppleClick = () => {
-    showToast(
-      'App Store (iOS)',
-      'Aplikasi sedang disiapkan untuk Apple App Store & TestFlight. Pre-registrasi email untuk akses awal!',
-      'apple'
-    );
   };
 
   const handleGoogleClick = () => {
@@ -140,15 +133,17 @@ export const CTASection: React.FC = () => {
 
             {/* Translucent Store Badges Row */}
             <div className="flex flex-wrap items-center gap-3 pt-5 mt-1 text-xs text-blue-100/80 font-medium">
-              <span className="text-xs text-blue-200/90 font-medium">Segera rilis di:</span>
+              <span className="text-xs text-blue-200/90 font-medium">Tersedia di App Store · Android segera hadir:</span>
               <div className="flex items-center gap-2">
-                <button
-                  onClick={handleAppleClick}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-all active:scale-95 cursor-pointer backdrop-blur-md shadow-xs"
+                <a
+                  href={APPLE_APP_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-all active:scale-95 cursor-pointer backdrop-blur-md shadow-xs"
                 >
                   <AppleLogo className="w-3.5 h-3.5 text-white shrink-0" />
                   <span className="font-semibold text-xs tracking-tight">App Store</span>
-                </button>
+                </a>
                 <button
                   onClick={handleGoogleClick}
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-all active:scale-95 cursor-pointer backdrop-blur-md shadow-xs"

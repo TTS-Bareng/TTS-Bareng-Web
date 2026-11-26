@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Play, Copy, Sparkles, Check } from 'lucide-react';
 import { AppleLogo, GooglePlayLogo } from './StoreIcons';
+import { APPLE_APP_STORE_URL } from '../lib/constants';
 
 interface CustomCrosswordWebModalProps {
   isOpen: boolean;
@@ -191,7 +192,7 @@ export const CustomCrosswordWebModal: React.FC<CustomCrosswordWebModalProps> = (
             {/* Download Row */}
             <div className="grid grid-cols-2 gap-2">
               <a
-                href="https://apps.apple.com"
+                href={APPLE_APP_STORE_URL}
                 target="_blank"
                 rel="noreferrer"
                 className="py-2.5 px-3 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 text-white font-bold text-[11px] flex items-center justify-center gap-2 border border-slate-700 transition-all"
