@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
 import { useToast } from './Toast';
-import { APPLE_APP_STORE_URL } from '../lib/constants';
+import { APPLE_APP_STORE_URL, INSTAGRAM_URL } from '../lib/constants';
 
 interface FooterProps {
   onOpenLegal?: (tab: 'privacy' | 'terms' | 'kbbi') => void;
@@ -155,6 +155,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                   className="hover:text-white transition-colors"
                 >
                   Unduh di App Store
+                </a>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Instagram (@mabar.tekatekisilang)
                 </a>
                 <button
                   onClick={handlePrivacyClick}
