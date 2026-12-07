@@ -2,13 +2,13 @@ import React from 'react';
 import { Users, Swords, Flame, BookOpen, Layers, Sparkles, Trophy } from 'lucide-react';
 
 const MARQUEE_ITEMS_FWD = [
-  { icon: BookOpen, text: '2.600+ Kosakata Rujukan KBBI', accent: true },
+  { icon: BookOpen, text: '3.800+ Kosakata Baku Indonesia', accent: true },
   { icon: Users, text: '1 Papan Live Co-op', accent: false },
   { icon: Swords, text: '1v1 Tug-of-War Arena', accent: true },
-  { icon: Layers, text: '30 Alam Tematik Nusantara', accent: false },
+  { icon: Layers, text: '61 Alam Tematik Nusantara', accent: false },
   { icon: Flame, text: 'Daily Rush 90 Detik', accent: true },
   { icon: Sparkles, text: 'Koleksi 19 Maskot 3D', accent: false },
-  { icon: Trophy, text: '300 Level Asah Otak', accent: false },
+  { icon: Trophy, text: '500 Bab Asah Otak', accent: false },
 ];
 
 const MARQUEE_ITEMS_REV = [
@@ -16,7 +16,7 @@ const MARQUEE_ITEMS_REV = [
   { icon: Users, text: 'Mabar Praktis via Link Kamar', accent: true },
   { icon: BookOpen, text: 'Kosakata Baku & Edukatif', accent: false },
   { icon: Swords, text: 'Adu Cepat Kata Real-time', accent: true },
-  { icon: Sparkles, text: '100% Bebas Paywall Stamina', accent: false },
+  { icon: Sparkles, text: 'Tanpa Sistem Energi & Iklan Pop-up', accent: false },
   { icon: Layers, text: 'Dari Kuliner hingga Astronomi', accent: false },
   { icon: Trophy, text: 'Kumpulkan Bintang & Streak Harian', accent: true },
 ];

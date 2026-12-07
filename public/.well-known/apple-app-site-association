@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["VU4PP3SY5B.com.syntheticae.ttsbareng"],
+        "components": [
+          {
+            "/": "/*",
+            "comment": "Match TTS Bareng deep links (?custom, ?room, ?tourney, ?level, ?rush)"
+          }
+        ]
+      }
+    ]
+  }
+}

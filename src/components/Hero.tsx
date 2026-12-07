@@ -31,8 +31,8 @@ export const Hero: React.FC = () => {
 
   const handleGoogleClick = () => {
     showToast(
-      'Google Play Store (Android)',
-      'Build APK & Google Play Console sedang proses verifikasi. Daftarkan email Anda untuk undangan rilis perdana!',
+      'Google Play (Android) — Segera Hadir',
+      'Saat ini TTS Bareng tersedia resmi di Apple App Store untuk iOS. Ikuti @mabar.tekatekisilang untuk kabar rilis Android!',
       'google'
     );
   };
@@ -138,15 +138,15 @@ export const Hero: React.FC = () => {
           >
             <div>
               <div className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-                2.600+
+                3.800+
               </div>
               <div className="text-[11px] sm:text-xs font-semibold text-slate-600 uppercase tracking-wider mt-0.5">
-                Rujukan KBBI
+                Kosakata Baku
               </div>
             </div>
             <div>
               <div className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-                30 Alam
+                61 Alam
               </div>
               <div className="text-[11px] sm:text-xs font-semibold text-slate-600 uppercase tracking-wider mt-0.5">
                 Tema Nusantara
@@ -155,10 +155,10 @@ export const Hero: React.FC = () => {
             <div>
               <div className="flex items-center gap-1 text-2xl sm:text-3xl font-black text-amber-500 tracking-tight">
                 <Star className="w-6 h-6 fill-current" />
-                <span>Gratis</span>
+                <span>500 Bab</span>
               </div>
               <div className="text-[11px] sm:text-xs font-semibold text-slate-600 uppercase tracking-wider mt-0.5">
-                Tanpa Paywall
+                Gratis &amp; Offline
               </div>
             </div>
           </motion.div>

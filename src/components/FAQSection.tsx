@@ -26,12 +26,12 @@ const FAQS: FAQItem[] = [
   {
     question: 'Apakah TTS Bareng gratis untuk dimainkan?',
     answer:
-      'TTS Bareng 100% gratis dimainkan tanpa sistem energi atau stamina bar yang membatasi sesi bermain Anda. Anda bisa memainkan seluruh 300 level klasik, Mabar Co-op, dan Daily Rush tanpa biaya tersembunyi.',
+      'TTS Bareng 100% gratis dimainkan tanpa sistem energi atau stamina bar yang membatasi sesi bermain Anda. Anda bisa memainkan seluruh 500 bab klasik offline, Mabar Co-op, dan Daily Rush tanpa iklan pop-up.',
   },
   {
     question: 'Kapan TTS Bareng resmi tersedia di Google Play & App Store?',
     answer:
-      'TTS Bareng sudah resmi tersedia di Apple App Store untuk pengguna iOS. Untuk versi Android (Google Play), rilis masih dalam tahap persiapan dan Anda dapat mendaftarkan email di bawah untuk mendapatkan notifikasi peluncuran.',
+      'TTS Bareng sudah resmi tersedia gratis di Apple App Store untuk pengguna iOS. Untuk versi Android (Google Play), peluncuran sedang disiapkan — pantau akun Instagram @mabar.tekatekisilang untuk kabar rilisnya.',
   },
 ];
 

@@ -132,7 +132,7 @@ export const FeatureShowcase: React.FC = () => {
   const [timerSeconds, setTimerSeconds] = useState<number>(87);
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
 
-  // 30 Alam State
+  // 61 Alam State
   const [selectedRealmIdx, setSelectedRealmIdx] = useState<number>(0);
 
   // Zen Tactile State
@@ -640,7 +640,7 @@ export const FeatureShowcase: React.FC = () => {
           {/* Mascot Explorer */}
           <img
             src="/maskot/Cheerful Plush Puzzle Explorer.webp"
-            alt="Mascot Explorer 30 Alam"
+            alt="Mascot Explorer 61 Alam"
             className="absolute bottom-0 right-1 w-28 sm:w-32 h-auto object-contain filter drop-shadow-md pointer-events-none select-none z-0"
             style={{ maxHeight: '55%' }}
           />
@@ -650,7 +650,7 @@ export const FeatureShowcase: React.FC = () => {
               <Globe className="w-5 h-5 stroke-[2.5]" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black tracking-tight text-slate-950 mb-1.5 max-w-[65%] leading-tight">
-              30 Alam Tematik
+              61 Alam Tematik
             </h3>
             <p className="text-xs sm:text-[13px] text-slate-600 mb-3.5 leading-relaxed max-w-[70%] font-normal">
               Dari kuliner pasar, satwa langka, dolanan tradisional, hingga astronomi dan sejarah Nusantara.

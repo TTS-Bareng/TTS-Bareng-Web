@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tts-bareng-web.akashaaa-id.workers.dev/sitemap.xml

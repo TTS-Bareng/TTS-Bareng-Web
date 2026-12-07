@@ -14,24 +14,30 @@ export const App: React.FC = () => {
   const [legalModalOpen, setLegalModalOpen] = useState(false);
   const [legalTab, setLegalTab] = useState<LegalTab>('privacy');
 
-  // Deep Link / Invite Modal state (?custom=..., ?tourney=..., ?room=...)
+  // Deep Link / Invite Modal state (?custom=..., ?tourney=..., ?room=..., ?level=..., ?rush=...)
   const [inviteModalOpen, setInviteModalOpen] = useState(false);
   const [customParam, setCustomParam] = useState<string | null>(null);
   const [tourneyParam, setTourneyParam] = useState<string | null>(null);
   const [roomParam, setRoomParam] = useState<string | null>(null);
+  const [levelParam, setLevelParam] = useState<string | null>(null);
+  const [rushParam, setRushParam] = useState<string | null>(null);
 
-  // Check URL query parameters for custom TTS, tournament, or mabar invitations
+  // Check URL query parameters for custom TTS, tournament, mabar, level, or daily rush invitations
   useEffect(() => {
     try {
       const searchParams = new URLSearchParams(window.location.search);
       const c = searchParams.get('custom') || searchParams.get('tts');
       const t = searchParams.get('tourney') || searchParams.get('cup');
       const r = searchParams.get('room') || searchParams.get('join') || searchParams.get('kamar');
+      const l = searchParams.get('level');
+      const rush = searchParams.get('rush');
 
-      if (c || t || r) {
+      if (c || t || r || l || rush) {
         setCustomParam(c);
         setTourneyParam(t);
         setRoomParam(r);
+        setLevelParam(l);
+        setRushParam(rush);
         setInviteModalOpen(true);
       }
     } catch {
@@ -108,6 +114,8 @@ export const App: React.FC = () => {
           customParam={customParam}
           tourneyParam={tourneyParam}
           roomParam={roomParam}
+          levelParam={levelParam}
+          rushParam={rushParam}
           onClose={() => setInviteModalOpen(false)}
         />
       </div>

@@ -9,6 +9,8 @@ interface CustomCrosswordWebModalProps {
   customParam?: string | null;
   tourneyParam?: string | null;
   roomParam?: string | null;
+  levelParam?: string | null;
+  rushParam?: string | null;
   onClose: () => void;
 }
 
@@ -47,6 +49,8 @@ export const CustomCrosswordWebModal: React.FC<CustomCrosswordWebModalProps> = (
   customParam,
   tourneyParam,
   roomParam,
+  levelParam,
+  rushParam,
   onClose,
 }) => {
   const [copied, setCopied] = useState(false);
@@ -66,6 +70,9 @@ export const CustomCrosswordWebModal: React.FC<CustomCrosswordWebModalProps> = (
       titleText = decoded.title;
       statsText = `${decoded.wordCount} Kata Tersusun • Kategori: ${decoded.category}`;
       subtitleText = `Temanmu telah merancang teka-teki silang khusus bertema "${decoded.category}". Buka aplikasi untuk memecahkannya sekarang!`;
+    } else {
+      titleText = 'Teka-Teki Silang Kreasi Teman';
+      subtitleText = 'Tautan TTS kustom ini siap dibuka langsung di aplikasi iOS TTS Bareng untuk langsung dimainkan.';
     }
   } else if (tourneyParam) {
     appUrl = `ttsbareng://?tourney=${encodeURIComponent(tourneyParam)}`;
@@ -77,6 +84,16 @@ export const CustomCrosswordWebModal: React.FC<CustomCrosswordWebModalProps> = (
     badgeText = 'UNDANGAN MABAR';
     titleText = `Kamar Mabar #${roomParam.toUpperCase()}`;
     subtitleText = 'Kamu diajak bermain satu papan berdua secara real-time di TTS Bareng!';
+  } else if (levelParam) {
+    appUrl = `ttsbareng://?level=${encodeURIComponent(levelParam)}`;
+    badgeText = 'TANTANGAN BAB TTS';
+    titleText = `Bab #${levelParam}`;
+    subtitleText = 'Lanjutkan petualangan kosakata Nusantara langsung pada bab ini di aplikasi TTS Bareng!';
+  } else if (rushParam) {
+    appUrl = 'ttsbareng://?rush=true';
+    badgeText = 'DAILY RUSH 90 DETIK';
+    titleText = 'Tantangan Harian 90 Detik';
+    subtitleText = 'Uji kecepatan pikirmu di papan harian baru setiap pukul 00:00 WIB!';
   }
 
   // Attempt automatic app launch on mobile
@@ -200,15 +217,13 @@ export const CustomCrosswordWebModal: React.FC<CustomCrosswordWebModalProps> = (
                 <AppleLogo className="w-4 h-4 fill-current" />
                 <span>App Store</span>
               </a>
-              <a
-                href="https://play.google.com"
-                target="_blank"
-                rel="noreferrer"
-                className="py-2.5 px-3 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 text-white font-bold text-[11px] flex items-center justify-center gap-2 border border-slate-700 transition-all"
+              <div
+                aria-disabled="true"
+                className="py-2.5 px-3 rounded-xl bg-slate-900/70 text-slate-400 font-semibold text-[11px] flex items-center justify-center gap-1.5 border border-slate-800 select-none"
               >
-                <GooglePlayLogo className="w-4 h-4" />
-                <span>Google Play</span>
-              </a>
+                <GooglePlayLogo className="w-4 h-4 opacity-60" />
+                <span>Android (Segera Hadir)</span>
+              </div>
             </div>
 
             {/* Copy Link Button */}

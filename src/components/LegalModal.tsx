@@ -289,7 +289,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   <div className="flex items-center gap-2 mb-1.5">
                     <BookOpen className="w-4 h-4 text-sky-400 shrink-0" />
                     <h3 className="text-sm font-black text-white">
-                      Atribusi Resmi Bahasa &amp; Integritas Leksikal
+                      Rujukan Kaidah Bahasa &amp; Integritas Leksikal
                     </h3>
                   </div>
                   <p className="text-xs text-sky-200/90 leading-relaxed">
@@ -315,7 +315,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                       Pelestarian Bahasa &amp; Budaya Nusantara
                     </h4>
                     <p className="text-slate-400 text-xs leading-relaxed">
-                      Kategori tematik mencakup 12 Alam Tematik Nusantara: fauna endemik, flora khatulistiwa, arsitektur pusaka, kuliner rempah tradisional, hingga istilah serapan modern guna memajukan literasi dan rasa cinta tanah air.
+                      Kategori tematik mencakup 61 Alam Tematik Nusantara: fauna endemik, flora khatulistiwa, arsitektur pusaka, kuliner rempah tradisional, hingga istilah serapan modern guna memajukan literasi dan rasa cinta tanah air.
                     </p>
                   </div>
 

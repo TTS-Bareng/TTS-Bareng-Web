@@ -116,7 +116,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                   Daily Rush 90 Detik
                 </a>
                 <a href="#fitur" className="hover:text-white transition-colors">
-                  30 Alam Tematik
+                  61 Alam Tematik
                 </a>
               </div>
             </div>
